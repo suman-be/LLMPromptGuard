@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LLMPromptGuard.Application/LLMPromptGuard.Application.csproj" />
+    <Project Path="src/LLMPromptGuard.Cli/LLMPromptGuard.Cli.csproj" />
+    <Project Path="src/LLMPromptGuard.Domain/LLMPromptGuard.Domain.csproj" />
+    <Project Path="src/LLMPromptGuard.Infrastructure/LLMPromptGuard.Infrastructure.csproj" />
+  </Folder>
+</Solution>
