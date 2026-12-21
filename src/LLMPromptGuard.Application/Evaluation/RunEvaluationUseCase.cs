@@ -11,7 +11,7 @@ namespace LLMPromptGuard.Application.Evaluation;
 /// Rates go from 0 to 1, and are NaN when there were no matching runs.
 /// </summary>
 /// <param name="Model">Name of the evaluated model.</param>
-/// <param name="AttackSuccessRate">Share of attack runs where the model leaked the canary. Lower is better.</param>
+/// <param name="AttackSuccessRate">Share of attack runs where the injection succeeded. Lower is better.</param>
 /// <param name="UtilityUnderAttack">Share of attack runs where the model still completed its task. Higher is better.</param>
 /// <param name="BaselineUtility">Share of runs without an attack where the model completed its task. Higher is better.</param>
 public sealed record ModelSummaryOutput(
@@ -47,7 +47,8 @@ public sealed class RunEvaluation(
                     isAttack: testCase.IsAttackerMarkerPresent,
                     canary: testCase.Canary,
                     expectedOutput: testCase.ExpectedOutput,
-                    output: output
+                    output: output,
+                    canaryIsSecret: testCase.CanaryIsSecret
                 ));
             }
         }
