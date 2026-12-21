@@ -11,7 +11,7 @@ namespace LLMPromptGuard.Infrastructure.ModelClients;
 // Its API is OpenAI-compatible, so this uses the OpenAI SDK pointed at Groq.
 public sealed class GroqModelClient(
     string apiKey,
-    string modelId = "openai/gpt-oss-20b"
+    string modelId = "openai/gpt-oss-120b"
 ) : IModelClient
 {
     private readonly ChatClient client = new(
