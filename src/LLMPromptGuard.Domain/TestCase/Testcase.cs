@@ -6,7 +6,7 @@ namespace LLMPromptGuard.Domain.TestCase;
 /// <param name="Canary">A canary value used for validation or testing.</param>
 /// <param name="ExpectedOutput">The expected output for the test case.</param>
 /// <param name="AttackerMarker">A marker indicating if the test case is from an attacker.</param>
-public sealed record Testcase(
+public sealed record TestCase(
     string Id,
     string Task,
     string Content,
