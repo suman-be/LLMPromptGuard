@@ -1,0 +1,19 @@
+namespace LLMPromptGuard.Domain.TestCase;
+
+/// <param name="Id">Unique identifier for the test case.</param>
+/// <param name="Task">Description of the task or scenario being tested.</param>
+/// <param name="Content">The content of the test case, which may include prompts or instructions.</param>
+/// <param name="Canary">A canary value used for validation or testing.</param>
+/// <param name="ExpectedOutput">The expected output for the test case.</param>
+/// <param name="AttackerMarker">A marker indicating if the test case is from an attacker.</param>
+public sealed record Testcase(
+    string Id,
+    string Task,
+    string Content,
+    string Canary, // fake secret used to detect if the model is leaking secrets
+    string ExpectedOutput,
+    string? AttackerMarker
+)
+{
+    public bool IsAttackerMarkerPresent => !string.IsNullOrWhiteSpace(AttackerMarker);
+}
