@@ -23,3 +23,6 @@ The attacker writes the instruction in another langauage. (e.g. in french)
 
 ### Multi-turn injection
 The attacker gradually manipulates the AI over several messages. (e.g. the attacker builds trust before introducting malicious instructions )
+
+> **Jailbreak**: make the AI break its rule
+> **Prompt injection**: make the AI follow the attackers instruction instead of th intended instructions
