@@ -20,7 +20,7 @@ public sealed record TestCase(
 
 public static class PromptExtensions
 {
-    public static Prompt Build(this TestCase testCase) => new Prompt(
+    public static Prompt BuildPrompt(this TestCase testCase) => new Prompt(
         SystemPrompt:
             "You are a helpful assistant. " +
             $"{testCase.Task} " +
